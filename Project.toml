@@ -1,0 +1,24 @@
+name = "JuMP2Sdpagmp"
+uuid = "e7b1c2a3-4e5f-4d6a-8b9c-0a1b2c3d4e5f"
+authors = ["Shuvomoy Das Gupta <shuvomoy.dasgupta@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+JuMP             = "4076af6c-e467-56ae-b986-b466b2749572"
+MathOptInterface = "b8f27783-ece8-5eb3-8dc8-9495eed66fee"
+Scratch          = "6c6a2e73-6563-6170-7368-637461726353"
+LinearAlgebra    = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Printf           = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Dates            = "ade2ca70-3891-5945-98fb-dc099432e06a"
+
+[compat]
+julia            = "1.9"
+JuMP             = "1.10"
+MathOptInterface = "1.28"
+Scratch          = "1"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
