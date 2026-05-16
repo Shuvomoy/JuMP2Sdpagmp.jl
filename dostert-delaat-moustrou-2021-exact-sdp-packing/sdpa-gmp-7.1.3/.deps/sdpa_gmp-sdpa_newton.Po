@@ -1,0 +1,982 @@
+sdpa_gmp-sdpa_newton.o: sdpa_newton.cpp /usr/include/stdc-predef.h \
+ sdpa_newton.h sdpa_dataset.h sdpa_jordan.h sdpa_linear.h sdpa_struct.h \
+ sdpa_include.h sdpa_right.h /usr/include/c++/7/iostream \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/c++config.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/os_defines.h \
+ /usr/include/features.h /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+ /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+ /usr/include/x86_64-linux-gnu/bits/long-double.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/cpu_defines.h \
+ /usr/include/c++/7/ostream /usr/include/c++/7/ios \
+ /usr/include/c++/7/iosfwd /usr/include/c++/7/bits/stringfwd.h \
+ /usr/include/c++/7/bits/memoryfwd.h /usr/include/c++/7/bits/postypes.h \
+ /usr/include/c++/7/cwchar /usr/include/wchar.h \
+ /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+ /usr/include/x86_64-linux-gnu/bits/floatn.h \
+ /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+ /usr/lib/gcc/x86_64-linux-gnu/7/include/stddef.h \
+ /usr/lib/gcc/x86_64-linux-gnu/7/include/stdarg.h \
+ /usr/include/x86_64-linux-gnu/bits/wchar.h \
+ /usr/include/x86_64-linux-gnu/bits/types/wint_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+ /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+ /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+ /usr/include/x86_64-linux-gnu/bits/wchar2.h /usr/include/c++/7/exception \
+ /usr/include/c++/7/bits/exception.h \
+ /usr/include/c++/7/bits/exception_ptr.h \
+ /usr/include/c++/7/bits/exception_defines.h \
+ /usr/include/c++/7/bits/cxxabi_init_exception.h \
+ /usr/include/c++/7/typeinfo /usr/include/c++/7/bits/hash_bytes.h \
+ /usr/include/c++/7/new /usr/include/c++/7/bits/nested_exception.h \
+ /usr/include/c++/7/bits/move.h /usr/include/c++/7/bits/concept_check.h \
+ /usr/include/c++/7/type_traits /usr/include/c++/7/bits/char_traits.h \
+ /usr/include/c++/7/bits/stl_algobase.h \
+ /usr/include/c++/7/bits/functexcept.h \
+ /usr/include/c++/7/bits/cpp_type_traits.h \
+ /usr/include/c++/7/ext/type_traits.h \
+ /usr/include/c++/7/ext/numeric_traits.h \
+ /usr/include/c++/7/bits/stl_pair.h \
+ /usr/include/c++/7/bits/stl_iterator_base_types.h \
+ /usr/include/c++/7/bits/stl_iterator_base_funcs.h \
+ /usr/include/c++/7/debug/assertions.h \
+ /usr/include/c++/7/bits/stl_iterator.h \
+ /usr/include/c++/7/bits/ptr_traits.h /usr/include/c++/7/debug/debug.h \
+ /usr/include/c++/7/bits/predefined_ops.h /usr/include/c++/7/cstdint \
+ /usr/lib/gcc/x86_64-linux-gnu/7/include/stdint.h /usr/include/stdint.h \
+ /usr/include/x86_64-linux-gnu/bits/types.h \
+ /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+ /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+ /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+ /usr/include/c++/7/bits/localefwd.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/c++locale.h \
+ /usr/include/c++/7/clocale /usr/include/locale.h \
+ /usr/include/x86_64-linux-gnu/bits/locale.h /usr/include/c++/7/cctype \
+ /usr/include/ctype.h /usr/include/endian.h \
+ /usr/include/x86_64-linux-gnu/bits/endian.h \
+ /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+ /usr/include/x86_64-linux-gnu/bits/byteswap-16.h \
+ /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+ /usr/include/c++/7/bits/ios_base.h /usr/include/c++/7/ext/atomicity.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/gthr.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/gthr-default.h \
+ /usr/include/pthread.h /usr/include/sched.h \
+ /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+ /usr/include/x86_64-linux-gnu/bits/sched.h \
+ /usr/include/x86_64-linux-gnu/bits/cpu-set.h /usr/include/time.h \
+ /usr/include/x86_64-linux-gnu/bits/time.h \
+ /usr/include/x86_64-linux-gnu/bits/timex.h \
+ /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+ /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
+ /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h \
+ /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+ /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+ /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+ /usr/include/x86_64-linux-gnu/bits/setjmp.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/atomic_word.h \
+ /usr/include/c++/7/bits/locale_classes.h /usr/include/c++/7/string \
+ /usr/include/c++/7/bits/allocator.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/c++allocator.h \
+ /usr/include/c++/7/ext/new_allocator.h \
+ /usr/include/c++/7/bits/ostream_insert.h \
+ /usr/include/c++/7/bits/cxxabi_forced.h \
+ /usr/include/c++/7/bits/stl_function.h \
+ /usr/include/c++/7/backward/binders.h \
+ /usr/include/c++/7/bits/range_access.h \
+ /usr/include/c++/7/initializer_list \
+ /usr/include/c++/7/bits/basic_string.h \
+ /usr/include/c++/7/ext/alloc_traits.h \
+ /usr/include/c++/7/bits/alloc_traits.h \
+ /usr/include/c++/7/ext/string_conversions.h /usr/include/c++/7/cstdlib \
+ /usr/include/stdlib.h /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+ /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+ /usr/include/x86_64-linux-gnu/sys/types.h \
+ /usr/include/x86_64-linux-gnu/sys/select.h \
+ /usr/include/x86_64-linux-gnu/bits/select.h \
+ /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+ /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+ /usr/include/x86_64-linux-gnu/bits/select2.h \
+ /usr/include/x86_64-linux-gnu/sys/sysmacros.h \
+ /usr/include/x86_64-linux-gnu/bits/sysmacros.h /usr/include/alloca.h \
+ /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h \
+ /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+ /usr/include/x86_64-linux-gnu/bits/stdlib.h \
+ /usr/include/c++/7/bits/std_abs.h /usr/include/c++/7/cstdio \
+ /usr/include/stdio.h /usr/include/x86_64-linux-gnu/bits/libio.h \
+ /usr/include/x86_64-linux-gnu/bits/_G_config.h \
+ /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/sys_errlist.h \
+ /usr/include/x86_64-linux-gnu/bits/stdio.h \
+ /usr/include/x86_64-linux-gnu/bits/stdio2.h /usr/include/c++/7/cerrno \
+ /usr/include/errno.h /usr/include/x86_64-linux-gnu/bits/errno.h \
+ /usr/include/linux/errno.h /usr/include/x86_64-linux-gnu/asm/errno.h \
+ /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
+ /usr/include/c++/7/bits/functional_hash.h \
+ /usr/include/c++/7/bits/basic_string.tcc \
+ /usr/include/c++/7/bits/locale_classes.tcc \
+ /usr/include/c++/7/system_error \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/error_constants.h \
+ /usr/include/c++/7/stdexcept /usr/include/c++/7/streambuf \
+ /usr/include/c++/7/bits/streambuf.tcc \
+ /usr/include/c++/7/bits/basic_ios.h \
+ /usr/include/c++/7/bits/locale_facets.h /usr/include/c++/7/cwctype \
+ /usr/include/wctype.h /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/ctype_base.h \
+ /usr/include/c++/7/bits/streambuf_iterator.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/ctype_inline.h \
+ /usr/include/c++/7/bits/locale_facets.tcc \
+ /usr/include/c++/7/bits/basic_ios.tcc \
+ /usr/include/c++/7/bits/ostream.tcc /usr/include/c++/7/istream \
+ /usr/include/c++/7/bits/istream.tcc /usr/include/c++/7/fstream \
+ /usr/include/c++/7/bits/codecvt.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/basic_file.h \
+ /usr/include/x86_64-linux-gnu/c++/7/bits/c++io.h \
+ /usr/include/c++/7/bits/fstream.tcc /usr/include/c++/7/cmath \
+ /usr/include/math.h /usr/include/x86_64-linux-gnu/bits/math-vector.h \
+ /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
+ /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
+ /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
+ /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+ /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
+ /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
+ /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
+ /usr/include/x86_64-linux-gnu/bits/mathinline.h \
+ /usr/include/c++/7/cstring /usr/include/string.h /usr/include/strings.h \
+ /usr/include/x86_64-linux-gnu/bits/strings_fortified.h \
+ /usr/include/x86_64-linux-gnu/bits/string_fortified.h sdpa_tool.h \
+ /usr/include/x86_64-linux-gnu/sys/time.h /usr/include/gmpxx.h \
+ /usr/include/c++/7/limits /usr/include/c++/7/utility \
+ /usr/include/c++/7/bits/stl_relops.h /usr/include/c++/7/algorithm \
+ /usr/include/c++/7/bits/stl_algo.h \
+ /usr/include/c++/7/bits/algorithmfwd.h \
+ /usr/include/c++/7/bits/stl_heap.h /usr/include/c++/7/bits/stl_tempbuf.h \
+ /usr/include/c++/7/bits/stl_construct.h \
+ /usr/include/c++/7/bits/uniform_int_dist.h /usr/include/c++/7/cfloat \
+ /usr/lib/gcc/x86_64-linux-gnu/7/include/float.h \
+ /usr/include/x86_64-linux-gnu/gmp.h \
+ /usr/lib/gcc/x86_64-linux-gnu/7/include-fixed/limits.h \
+ /usr/lib/gcc/x86_64-linux-gnu/7/include-fixed/syslimits.h \
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/uio_lim.h sdpa_algebra.h \
+ mpack/mblas_gmp.h mpack/mpack_config.h /usr/include/c++/7/stdlib.h \
+ /usr/include/inttypes.h mpack/mutils_gmp.h mpack/mlapack_gmp.h \
+ sdpa_chordal.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/InpMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/DenseMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/Utilities.h \
+ /usr/include/c++/7/math.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/MM.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/DLIST.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/CV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/FV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PCV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PDV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PFV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PIV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/IP.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/I2OP.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/newsort.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/mdot.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/util.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/ZV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/iohb.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/axpy.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Drand.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Drand/Drand.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Drand/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/A2.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../SPOOLES.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/ZV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/../DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/../DV/DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/../DV/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../IV/IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../IV/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL/IVL.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../ZV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/IVL.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/../IVL.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/ETree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../SPOOLES.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/Tree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/../DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../DV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/misc.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../DenseMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../InpMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../ETree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Coords.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Coords/Coords.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Coords/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/MSMD.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IIheap.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IIheap/IIheap.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IIheap/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../ETree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/GPart.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG/BPG.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG/../Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/DSTree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/../Tree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../Tree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../cfiles.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/DDsepInfo.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/IV.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/SymbFac.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../ETree.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Graph.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../InpMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/Pencil.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../InpMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../DenseMtx.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../Drand.h \
+ /home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../SPOOLES.h \
+ sdpa_parts.h
+
+/usr/include/stdc-predef.h:
+
+sdpa_newton.h:
+
+sdpa_dataset.h:
+
+sdpa_jordan.h:
+
+sdpa_linear.h:
+
+sdpa_struct.h:
+
+sdpa_include.h:
+
+sdpa_right.h:
+
+/usr/include/c++/7/iostream:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/c++config.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/os_defines.h:
+
+/usr/include/features.h:
+
+/usr/include/x86_64-linux-gnu/sys/cdefs.h:
+
+/usr/include/x86_64-linux-gnu/bits/wordsize.h:
+
+/usr/include/x86_64-linux-gnu/bits/long-double.h:
+
+/usr/include/x86_64-linux-gnu/gnu/stubs.h:
+
+/usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/cpu_defines.h:
+
+/usr/include/c++/7/ostream:
+
+/usr/include/c++/7/ios:
+
+/usr/include/c++/7/iosfwd:
+
+/usr/include/c++/7/bits/stringfwd.h:
+
+/usr/include/c++/7/bits/memoryfwd.h:
+
+/usr/include/c++/7/bits/postypes.h:
+
+/usr/include/c++/7/cwchar:
+
+/usr/include/wchar.h:
+
+/usr/include/x86_64-linux-gnu/bits/libc-header-start.h:
+
+/usr/include/x86_64-linux-gnu/bits/floatn.h:
+
+/usr/include/x86_64-linux-gnu/bits/floatn-common.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/7/include/stddef.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/7/include/stdarg.h:
+
+/usr/include/x86_64-linux-gnu/bits/wchar.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/wint_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/FILE.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/wchar2.h:
+
+/usr/include/c++/7/exception:
+
+/usr/include/c++/7/bits/exception.h:
+
+/usr/include/c++/7/bits/exception_ptr.h:
+
+/usr/include/c++/7/bits/exception_defines.h:
+
+/usr/include/c++/7/bits/cxxabi_init_exception.h:
+
+/usr/include/c++/7/typeinfo:
+
+/usr/include/c++/7/bits/hash_bytes.h:
+
+/usr/include/c++/7/new:
+
+/usr/include/c++/7/bits/nested_exception.h:
+
+/usr/include/c++/7/bits/move.h:
+
+/usr/include/c++/7/bits/concept_check.h:
+
+/usr/include/c++/7/type_traits:
+
+/usr/include/c++/7/bits/char_traits.h:
+
+/usr/include/c++/7/bits/stl_algobase.h:
+
+/usr/include/c++/7/bits/functexcept.h:
+
+/usr/include/c++/7/bits/cpp_type_traits.h:
+
+/usr/include/c++/7/ext/type_traits.h:
+
+/usr/include/c++/7/ext/numeric_traits.h:
+
+/usr/include/c++/7/bits/stl_pair.h:
+
+/usr/include/c++/7/bits/stl_iterator_base_types.h:
+
+/usr/include/c++/7/bits/stl_iterator_base_funcs.h:
+
+/usr/include/c++/7/debug/assertions.h:
+
+/usr/include/c++/7/bits/stl_iterator.h:
+
+/usr/include/c++/7/bits/ptr_traits.h:
+
+/usr/include/c++/7/debug/debug.h:
+
+/usr/include/c++/7/bits/predefined_ops.h:
+
+/usr/include/c++/7/cstdint:
+
+/usr/lib/gcc/x86_64-linux-gnu/7/include/stdint.h:
+
+/usr/include/stdint.h:
+
+/usr/include/x86_64-linux-gnu/bits/types.h:
+
+/usr/include/x86_64-linux-gnu/bits/typesizes.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdint-intn.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdint-uintn.h:
+
+/usr/include/c++/7/bits/localefwd.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/c++locale.h:
+
+/usr/include/c++/7/clocale:
+
+/usr/include/locale.h:
+
+/usr/include/x86_64-linux-gnu/bits/locale.h:
+
+/usr/include/c++/7/cctype:
+
+/usr/include/ctype.h:
+
+/usr/include/endian.h:
+
+/usr/include/x86_64-linux-gnu/bits/endian.h:
+
+/usr/include/x86_64-linux-gnu/bits/byteswap.h:
+
+/usr/include/x86_64-linux-gnu/bits/byteswap-16.h:
+
+/usr/include/x86_64-linux-gnu/bits/uintn-identity.h:
+
+/usr/include/c++/7/bits/ios_base.h:
+
+/usr/include/c++/7/ext/atomicity.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/gthr.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/gthr-default.h:
+
+/usr/include/pthread.h:
+
+/usr/include/sched.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
+
+/usr/include/x86_64-linux-gnu/bits/sched.h:
+
+/usr/include/x86_64-linux-gnu/bits/cpu-set.h:
+
+/usr/include/time.h:
+
+/usr/include/x86_64-linux-gnu/bits/time.h:
+
+/usr/include/x86_64-linux-gnu/bits/timex.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_tm.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
+
+/usr/include/x86_64-linux-gnu/bits/thread-shared-types.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
+
+/usr/include/x86_64-linux-gnu/bits/setjmp.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/atomic_word.h:
+
+/usr/include/c++/7/bits/locale_classes.h:
+
+/usr/include/c++/7/string:
+
+/usr/include/c++/7/bits/allocator.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/c++allocator.h:
+
+/usr/include/c++/7/ext/new_allocator.h:
+
+/usr/include/c++/7/bits/ostream_insert.h:
+
+/usr/include/c++/7/bits/cxxabi_forced.h:
+
+/usr/include/c++/7/bits/stl_function.h:
+
+/usr/include/c++/7/backward/binders.h:
+
+/usr/include/c++/7/bits/range_access.h:
+
+/usr/include/c++/7/initializer_list:
+
+/usr/include/c++/7/bits/basic_string.h:
+
+/usr/include/c++/7/ext/alloc_traits.h:
+
+/usr/include/c++/7/bits/alloc_traits.h:
+
+/usr/include/c++/7/ext/string_conversions.h:
+
+/usr/include/c++/7/cstdlib:
+
+/usr/include/stdlib.h:
+
+/usr/include/x86_64-linux-gnu/bits/waitflags.h:
+
+/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+
+/usr/include/x86_64-linux-gnu/sys/types.h:
+
+/usr/include/x86_64-linux-gnu/sys/select.h:
+
+/usr/include/x86_64-linux-gnu/bits/select.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
+
+/usr/include/x86_64-linux-gnu/bits/select2.h:
+
+/usr/include/x86_64-linux-gnu/sys/sysmacros.h:
+
+/usr/include/x86_64-linux-gnu/bits/sysmacros.h:
+
+/usr/include/alloca.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdlib.h:
+
+/usr/include/c++/7/bits/std_abs.h:
+
+/usr/include/c++/7/cstdio:
+
+/usr/include/stdio.h:
+
+/usr/include/x86_64-linux-gnu/bits/libio.h:
+
+/usr/include/x86_64-linux-gnu/bits/_G_config.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdio_lim.h:
+
+/usr/include/x86_64-linux-gnu/bits/sys_errlist.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdio.h:
+
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:
+
+/usr/include/c++/7/cerrno:
+
+/usr/include/errno.h:
+
+/usr/include/x86_64-linux-gnu/bits/errno.h:
+
+/usr/include/linux/errno.h:
+
+/usr/include/x86_64-linux-gnu/asm/errno.h:
+
+/usr/include/asm-generic/errno.h:
+
+/usr/include/asm-generic/errno-base.h:
+
+/usr/include/c++/7/bits/functional_hash.h:
+
+/usr/include/c++/7/bits/basic_string.tcc:
+
+/usr/include/c++/7/bits/locale_classes.tcc:
+
+/usr/include/c++/7/system_error:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/error_constants.h:
+
+/usr/include/c++/7/stdexcept:
+
+/usr/include/c++/7/streambuf:
+
+/usr/include/c++/7/bits/streambuf.tcc:
+
+/usr/include/c++/7/bits/basic_ios.h:
+
+/usr/include/c++/7/bits/locale_facets.h:
+
+/usr/include/c++/7/cwctype:
+
+/usr/include/wctype.h:
+
+/usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/ctype_base.h:
+
+/usr/include/c++/7/bits/streambuf_iterator.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/ctype_inline.h:
+
+/usr/include/c++/7/bits/locale_facets.tcc:
+
+/usr/include/c++/7/bits/basic_ios.tcc:
+
+/usr/include/c++/7/bits/ostream.tcc:
+
+/usr/include/c++/7/istream:
+
+/usr/include/c++/7/bits/istream.tcc:
+
+/usr/include/c++/7/fstream:
+
+/usr/include/c++/7/bits/codecvt.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/basic_file.h:
+
+/usr/include/x86_64-linux-gnu/c++/7/bits/c++io.h:
+
+/usr/include/c++/7/bits/fstream.tcc:
+
+/usr/include/c++/7/cmath:
+
+/usr/include/math.h:
+
+/usr/include/x86_64-linux-gnu/bits/math-vector.h:
+
+/usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h:
+
+/usr/include/x86_64-linux-gnu/bits/flt-eval-method.h:
+
+/usr/include/x86_64-linux-gnu/bits/fp-logb.h:
+
+/usr/include/x86_64-linux-gnu/bits/fp-fast.h:
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h:
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls.h:
+
+/usr/include/x86_64-linux-gnu/bits/iscanonical.h:
+
+/usr/include/x86_64-linux-gnu/bits/mathinline.h:
+
+/usr/include/c++/7/cstring:
+
+/usr/include/string.h:
+
+/usr/include/strings.h:
+
+/usr/include/x86_64-linux-gnu/bits/strings_fortified.h:
+
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:
+
+sdpa_tool.h:
+
+/usr/include/x86_64-linux-gnu/sys/time.h:
+
+/usr/include/gmpxx.h:
+
+/usr/include/c++/7/limits:
+
+/usr/include/c++/7/utility:
+
+/usr/include/c++/7/bits/stl_relops.h:
+
+/usr/include/c++/7/algorithm:
+
+/usr/include/c++/7/bits/stl_algo.h:
+
+/usr/include/c++/7/bits/algorithmfwd.h:
+
+/usr/include/c++/7/bits/stl_heap.h:
+
+/usr/include/c++/7/bits/stl_tempbuf.h:
+
+/usr/include/c++/7/bits/stl_construct.h:
+
+/usr/include/c++/7/bits/uniform_int_dist.h:
+
+/usr/include/c++/7/cfloat:
+
+/usr/lib/gcc/x86_64-linux-gnu/7/include/float.h:
+
+/usr/include/x86_64-linux-gnu/gmp.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/7/include-fixed/limits.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/7/include-fixed/syslimits.h:
+
+/usr/include/limits.h:
+
+/usr/include/x86_64-linux-gnu/bits/posix1_lim.h:
+
+/usr/include/x86_64-linux-gnu/bits/local_lim.h:
+
+/usr/include/linux/limits.h:
+
+/usr/include/x86_64-linux-gnu/bits/posix2_lim.h:
+
+/usr/include/x86_64-linux-gnu/bits/xopen_lim.h:
+
+/usr/include/x86_64-linux-gnu/bits/uio_lim.h:
+
+sdpa_algebra.h:
+
+mpack/mblas_gmp.h:
+
+mpack/mpack_config.h:
+
+/usr/include/c++/7/stdlib.h:
+
+/usr/include/inttypes.h:
+
+mpack/mutils_gmp.h:
+
+mpack/mlapack_gmp.h:
+
+sdpa_chordal.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/InpMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/DenseMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/Utilities.h:
+
+/usr/include/c++/7/math.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/MM.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/DLIST.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/CV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/FV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PCV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PDV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PFV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/PIV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/IP.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/I2OP.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/newsort.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/mdot.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/util.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/ZV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/iohb.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Utilities/axpy.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Drand.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Drand/Drand.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../Drand/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/A2.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../SPOOLES.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/ZV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/../DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/../DV/DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../ZV/../DV/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../IV/IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../IV/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DenseMtx/../A2/../DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL/IVL.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../IVL/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../ZV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/InpMtx/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/IVL.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/../IVL.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/Graph/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/ETree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../SPOOLES.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/Tree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../Tree/../DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/ETree/../DV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/misc.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../DenseMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../InpMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../ETree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Coords.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Coords/Coords.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Coords/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/MSMD.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IIheap.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IIheap/IIheap.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IIheap/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../ETree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../MSMD/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/GPart.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG/BPG.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG/../Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../BPG/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/DSTree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/../Tree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../DSTree/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../Tree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/../cfiles.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/misc/../GPart/DDsepInfo.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/IV.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/SymbFac.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../ETree.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Graph.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../InpMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/Pencil.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../InpMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../DenseMtx.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../Drand.h:
+
+/home/david/Dropbox/Build/sdpa-gmp-7.1.3/spooles/build/SymbFac/../Pencil/../SPOOLES.h:
+
+sdpa_parts.h:
